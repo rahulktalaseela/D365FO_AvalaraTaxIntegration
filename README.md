@@ -1,0 +1,1 @@
+“Avalara is integrated with the S’well API framework to provide real-time tax calculation and address validation for orders synced into D365. The S’well API calls Avalara during order creation, retrieves accurate tax amounts, and sends the validated data into D365 Finance for automated posting and compliance
